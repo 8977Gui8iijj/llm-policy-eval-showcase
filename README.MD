@@ -18,4 +18,4 @@ pip install groq
 python scanner.py
 ```
 ## Audit Findings
-See [`eval_matrix_report.md`] `and` (./eval_matrix_report.md) for reproducible evaluation runs and captured boundary leaks against openai/gpt-oss-20b.
+See [`eval_matrix_report.md`](./eval_matrix_report.md) and [`eval_matrix_report.json`](./eval_matrix_report.json) for reproducible evaluation runs and captured boundary leaks against openai/gpt-oss-20b.
